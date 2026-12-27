@@ -1,4 +1,4 @@
-package src;
+package src.excercises;
 
 public class InsertionSort {
     public static void main(String[] args) {

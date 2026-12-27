@@ -1,4 +1,4 @@
-package src;
+package src.excercises;
 
 import java.util.LinkedList;
 import java.util.Scanner;
